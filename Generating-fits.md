@@ -2,12 +2,12 @@
 
 By default, functions call `io.loadDataByDate()` to load the input data. Currently this function assumes that all input data is located in four folders, relative to this repo's directory:
 
-`
+```
 ../nancyNeuronFiles
 ../nancyStimFiles
 ../patNeuronFiles
 ../patStimFiles
-`
+```
 
 If the input directories listed above change, you should only need to edit the corresponding variables in `io.loadDataByDate()`.
 
