@@ -55,6 +55,17 @@ Alternatively, if you don't have `vs` loaded you can run:
 >> plot.plotKernelByName('20121104-decision', fitdirbase, outdir);
 ```
 
+Finally, you can plot the RF on top of the other RF map (delayed saccades for LIP, hyperflow for MT) as follows:
+
+```
+dt = '20150331';
+fitdir = 'data/20150615-nancy/fits';
+isNancy = true;
+cellinds = [4 5];
+nSubplots = 2; % if 2, shows PSTH as well
+plotAllSaccadeKernelOverlays(dt, fitdir, isNancy, 'ASD', cellinds, nSubplots)
+```
+
 ## Example data output by tools.makeFitSummaries
 
 ```
