@@ -1,15 +1,15 @@
 ## Input data
 
-All fitting begins from `fitAllSTRFs()`. By default, this file assumes that all input data is located in four folders, located in the parent directory:
+All fitting begins with `fitAllSTRFs()`. By default, this file calls `io.loadDataByDate()` to load the input data. Currently, this function assumes that all input data is located in four folders, relative to this repo's directory:
 
-* nancyNeuronFiles
-* nancyStimFiles
-* patNeuronFiles
-* patStimFiles
+* ../nancyNeuronFiles
+* ../nancyStimFiles
+* ../patNeuronFiles
+* ../patStimFiles
 
-Monkey names are usually treated as bools, which you'll usually see referred to as `isNancy`.
+If the input directories listed above change, you should only need to edit the corresponding variables in `io.loadDataByDate()`.
 
-To load the data for a particular day's session, for example:
+In function arguments monkey names are usually treated as bools; you'll usually see these referred to as `isNancy`. To load the data for a particular day's session, for example:
 
 `data = io.loadDataByDate(dt, isNancy);`
 
