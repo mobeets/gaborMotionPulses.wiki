@@ -1,6 +1,6 @@
 ## Input data
 
-All fitting begins with `fitAllSTRFs()`. By default, this file calls `io.loadDataByDate()` to load the input data. Currently, this function assumes that all input data is located in four folders, relative to this repo's directory:
+By default, functions call `io.loadDataByDate()` to load the input data. Currently this function assumes that all input data is located in four folders, relative to this repo's directory:
 
 * ../nancyNeuronFiles
 * ../nancyStimFiles
@@ -15,7 +15,7 @@ In function arguments monkey names are usually treated as bools; you'll usually 
 
 ## Fitting
 
-The last argument of `fitAllSTRFs()` looks for substrings like `cells` and `behavior` as well as fitting methods like `ASD`, `Flat`, and `ML`. You can list one or multiple of these to fit things in batch.
+All fitting begins with `fitAllSTRFs()`. The first argument specifies the output folder, while the second specifies which monkey's data to fit. The last argument looks for substrings like `cells` and `behavior` as well as fitting methods like `ASD`, `Flat`, and `ML`. You can list one or multiple of these to fit things in batch.
 
 ### Examples
 
