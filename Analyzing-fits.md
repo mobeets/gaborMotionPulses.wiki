@@ -49,7 +49,7 @@ Once you have the `vs` variable from above, here's a few ways of plotting the ke
 Alternatively, if you don't have `vs` loaded you can run:
 
 ```
->> fitdirbase = '20150615`;
+>> fitdirbase = '20150615';
 >> outdir = 'tmp'; % saves the plot to ./tmp
 >> plot.plotKernelByName('20121104-LIP-1', fitdirbase, outdir);
 >> plot.plotKernelByName('20121104-decision', fitdirbase, outdir);
